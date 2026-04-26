@@ -1,0 +1,52 @@
+# Design Filter Configuration
+# Set threshold to null to disable filtering for that metric.
+# 'higher: true' means the value must be >= threshold.
+# 'higher: false' means the value must be <= threshold.
+
+binder_plddt:
+  threshold: null
+  higher: true
+
+target_plddt:
+  threshold: null
+  higher: true
+
+ddG:
+  threshold: null
+  higher: false
+
+dSASA:
+  threshold: null
+  higher: true
+
+shape_complementarity:
+  threshold: null
+  higher: true
+
+packstat:
+  threshold: null
+  higher: true
+
+dG_SASA_ratio:
+  threshold: null
+  higher: false
+
+hbonds:
+  threshold: null
+  higher: true
+
+delta_unsat:
+  threshold: null
+  higher: false
+
+binder_score:
+  threshold: null
+  higher: false
+
+surface_hydrophobicity:
+  threshold: null
+  higher: false
+
+interface_fraction:
+  threshold: null
+  higher: true

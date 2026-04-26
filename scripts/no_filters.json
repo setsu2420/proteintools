@@ -1,0 +1,18 @@
+{
+    "MPNN_score": {"threshold": null, "higher": false},
+    "MPNN_seq_recovery": {"threshold": null, "higher": false},
+    "Average_pLDDT": {"threshold": null, "higher": true},
+    "Average_pTM": {"threshold": null, "higher": true},
+    "Average_i_pTM": {"threshold": null, "higher": true},
+    "Average_i_pAE": {"threshold": null, "higher": false},
+    "Average_Binder_Energy_Score": {"threshold": null, "higher": false},
+    "Average_Surface_Hydrophobicity": {"threshold": null, "higher": false},
+    "Average_ShapeComplementarity": {"threshold": null, "higher": true},
+    "Average_PackStat": {"threshold": null, "higher": true},
+    "Average_dG": {"threshold": null, "higher": false},
+    "Average_dSASA": {"threshold": null, "higher": true},
+    "Average_n_InterfaceResidues": {"threshold": null, "higher": true},
+    "Average_n_InterfaceHbonds": {"threshold": null, "higher": true},
+    "Average_n_InterfaceUnsatHbonds": {"threshold": null, "higher": false},
+    "Average_Binder_Loop%": {"threshold": null, "higher": false}
+}

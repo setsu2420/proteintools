@@ -1,0 +1,13 @@
+entities:
+  - file:
+      path: target/8TCG_pruned.cif
+      include:
+        - chain:
+            id: A
+        - chain:
+            id: B
+        - chain:
+            id: C
+  - protein:
+      id: D
+      sequence: 100..100

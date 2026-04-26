@@ -1,0 +1,12 @@
+{
+    "design_path": "example/output/bindcraft/",
+    "binder_name": "8TCG",
+    "starting_pdb": "example/target/8TCG_pruned.pdb",
+    "chains": "A,B,C",
+    "target_hotspot_residues": "A150,B150",
+    "lengths": [
+        50,
+        70
+    ],
+    "number_of_final_designs": 100
+}

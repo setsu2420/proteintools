@@ -1,0 +1,14 @@
+# Environment & Tools (Weights, etc.)
+env/
+tools/
+.runtime/
+msa_cache/
+__pycache__/
+*.egg-info/
+
+# Outputs
+example/output/
+8tcg_boltz.cif
+
+# Others
+.DS_Store

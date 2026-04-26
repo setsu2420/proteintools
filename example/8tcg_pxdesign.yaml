@@ -1,0 +1,11 @@
+# PXDesign configuration for 8TCG target
+target:
+  file: "example/target/8TCG_pruned.cif"
+  chains:
+    A:
+      hotspots: [150]
+    B:
+      hotspots: [150]
+    C: "all"
+
+binder_length: 60

@@ -1,0 +1,13 @@
+{
+  "8tcg_design": {
+    "dialect": 2,
+    "input": "example/target/8TCG.pdb",
+    "contig": "50-70,/0,A1-440,B113-354,C3-74",
+    "infer_ori_strategy": "hotspots",
+    "select_hotspots": {
+      "A150": "CA",
+      "B150": "CA"
+    },
+    "is_non_loopy": true
+  }
+}
